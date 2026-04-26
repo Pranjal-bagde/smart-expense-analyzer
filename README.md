@@ -1,4 +1,4 @@
-# smart-expense-analyzer and Financial health prediction using machine learning
+# smart expense analyzer using machine learning
 
 ## overview
 This project analyzes user spending patterns and predicts financial stress
